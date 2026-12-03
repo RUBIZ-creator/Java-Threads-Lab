@@ -1,0 +1,12 @@
+
+Student Name: Rubaiba
+Roll Number: B23110106057
+Lab: Java Threads LabOperating System: Windows 10 Pro 64-bit
+Processor: Intel Core i5-7200U @ 2.50 GHz
+Physical Cores: 2
+Logical Processors: 4
+RAM: 8 GB (7.90 GB usable)
+Graphics: Intel HD Graphics 620
+Storage: 119 GB SSD + 466 GB HDD
+Java Version: JDK 21
+Available Java Processors: 4
